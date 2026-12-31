@@ -49,7 +49,9 @@ public class Estudiante {
         }
     }
 
-    // TODO (Estudiante 1 - GitHub): Implementar public boolean estaAprobado()
+    public boolean estaAprobado() {
+        return this.notaFinal >= 14.0;
+    }
     // Debe retornar true si notaFinal >= 14.0, caso contrario false.
 
     public String mostrarInformacion() {
